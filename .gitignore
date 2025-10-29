@@ -1,0 +1,16 @@
+# Ignore reports and log files
+reports/
+*.log
+
+# Ignore system files
+*.swp
+*.tmp
+*.bak
+
+# Ignore Python or shell script cache files
+__pycache__/
+*.pyc
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
