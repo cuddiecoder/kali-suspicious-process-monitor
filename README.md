@@ -15,6 +15,4 @@ Each log file contains:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/cuddiecoder/process_monitor.git
-   cd process_monitor
-
+   git clone https://github.com/cuddiecoder/kali-suspicious-process-monitor.git
